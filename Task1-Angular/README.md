@@ -17,3 +17,18 @@ Open this project folder in VS Code. The .vscode directory includes the Angular 
 4. Use Terminal > Run Build Task to compile the application.
 
 The favicon is in src/favicon.ico. Sample fictional records for manual testing are in src/assets/sample-students.json. They are not automatically inserted into the application/database.
+
+
+## Project UI previews
+
+Illustrative views based on the Angular templates and styles; these are not live execution screenshots.
+
+![Dashboard preview](screenshots/01-dashboard-preview.png)
+
+![Student list preview](screenshots/02-student-list-preview.png)
+
+![Edit student preview](screenshots/03-edit-student-preview.png)
+
+![Search preview](screenshots/04-search-preview.png)
+
+[View the preview gallery](screenshots/)
