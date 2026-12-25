@@ -1,0 +1,14 @@
+[
+  {
+    "fullName": "Rahul Sharma",
+    "email": "rahul@example.com",
+    "course": "Java",
+    "age": 22
+  },
+  {
+    "fullName": "Priya Rao",
+    "email": "priya@example.com",
+    "course": "Angular",
+    "age": 21
+  }
+]
