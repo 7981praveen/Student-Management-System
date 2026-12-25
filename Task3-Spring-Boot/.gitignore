@@ -1,0 +1,14 @@
+node_modules/
+.angular/
+dist/
+target/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.log
+.DS_Store
