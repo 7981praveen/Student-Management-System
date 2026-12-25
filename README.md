@@ -1,26 +1,27 @@
 # Student Management System
+
 Full-stack practice project in three connected learning stages.
 
-| Assignment | Folder | Technologies |
+## Download the project
+
+[Download Student-Management-System.zip](Student-Management-System.zip)
+
+Extract the ZIP file. It contains all source files and setup instructions organized as follows:
+
+| Assignment | Folder inside ZIP | Technologies |
 |---|---|---|
-| 1 | [01-angular](01-angular/) | Angular, TypeScript, in-memory data |
-| 2 | [02-spring-framework](02-spring-framework/) | Java 11, Spring Context, ArrayList |
-| 3 | [03-full-stack](03-full-stack/) | Angular, Spring Boot 3, JPA, PostgreSQL |
+| 1 | 01-angular | Angular, TypeScript, in-memory data |
+| 2 | 02-spring-framework | Java 11, Spring Context, ArrayList |
+| 3 | 03-full-stack | Angular, Spring Boot 3, JPA, PostgreSQL |
 
 ## Start here
-Follow the per-folder README in order. Each project has source code and setup steps. The frontend validates and displays records, supports search, update and confirmed delete. Assignment 2 shows constructor injection with Spring-managed Beans. Assignment 3 connects Angular to a REST controller, service, JPA repository and PostgreSQL.
-
-```
-Angular -> HTTP/JSON -> Spring Boot Controller -> Service -> Repository -> PostgreSQL
-```
-
-Study each stage, type or review the code yourself, run it, and check the test plan before submitting. Do not present untested code or invented screenshots as working results. Keep database credentials private.
+Follow each folder's README in order. The application includes student registration, listing, search, edit, confirmed delete and validation. Assignment 2 demonstrates constructor injection with Spring-managed beans. Assignment 3 connects Angular to PostgreSQL through a REST API.
 
 ## Submission checklist
-- [ ] Run the independent Angular frontend and capture list, add/edit, search.
-- [ ] Run the plain Spring sample and capture console output.
-- [ ] Run the Spring Boot backend with PostgreSQL, verify each API in Postman.
-- [ ] Run the full-stack frontend, verify persistence and capture actual screenshots.
-- [ ] Explain the model, component, service, repository, dependency injection, REST and database flow.
+- [ ] Run the Angular frontend and capture list, form and search screenshots.
+- [ ] Run the Spring console application and capture output.
+- [ ] Run the Spring Boot backend with PostgreSQL and verify the five APIs.
+- [ ] Run the full-stack frontend and verify persistence.
+- [ ] Review and explain the code in each stage.
 
-All example student details are fictional. This is a local learning application, not an authenticated production system. No database password is included.
+Source files are prepared, but builds and runtime tests still need to be completed. No database passwords are included. The student examples are fictional; this is a local learning project, not a production service.
