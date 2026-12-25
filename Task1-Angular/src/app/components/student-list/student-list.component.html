@@ -1,0 +1,18 @@
+<div class="page-heading"><div><h1>Students</h1><p class="muted">Register, search and manage student records.</p></div><span class="total">{{students.length}} students</span></div>
+<div aria-live="polite">
+  @if (success) { <p class="notice success">{{success}}</p> }
+  @if (error) { <p class="notice error">{{error}}</p> }
+</div>
+<app-student-form [student]="editing" [busy]="busy" [resetToken]="resetToken" (saved)="save($event)" (cancelled)="cancel()" />
+<section class="panel">
+  <div class="list-heading"><h2>Student list</h2><input type="search" aria-label="Search students" [(ngModel)]="query" placeholder="Search name, email or course"></div>
+  @if (loading) { <p class="muted">Loading students...</p> }
+  @else if (filtered.length === 0) { <p class="empty">{{query ? 'No matching students.' : 'No students registered yet.'}}</p> }
+  @else {
+    <div class="table-scroll"><table><thead><tr><th>ID</th><th>Full name</th><th>Email</th><th>Course</th><th>Age</th><th>Actions</th></tr></thead>
+      <tbody>@for (student of filtered; track student.id) {
+        <tr><td>{{student.id}}</td><td>{{student.fullName}}</td><td>{{student.email}}</td><td>{{student.course}}</td><td>{{student.age}}</td>
+          <td class="row-actions"><button class="secondary" [disabled]="busy" (click)="edit(student)">Edit</button> <button class="danger" [disabled]="busy" (click)="remove(student)">Delete</button></td></tr>
+      }</tbody></table></div>
+  }
+</section>
