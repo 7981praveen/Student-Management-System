@@ -1,0 +1,17 @@
+<section class="panel">
+  <h2>{{ student ? 'Edit student #' + student.id : 'Add student' }}</h2>
+  <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+    <div class="form-grid">
+      <div><label for="fullName">Full name</label><input id="fullName" formControlName="fullName" placeholder="Full name" maxlength="100">
+        @if (invalid('fullName')) { <small class="error">Enter a name of 2–100 characters.</small> }</div>
+      <div><label for="email">Email</label><input id="email" type="email" formControlName="email" placeholder="name@example.com" maxlength="150">
+        @if (invalid('email')) { <small class="error">Enter a valid email.</small> }</div>
+      <div><label for="course">Course</label><input id="course" formControlName="course" placeholder="Java" maxlength="100">
+        @if (invalid('course')) { <small class="error">Course is required (max 100 characters).</small> }</div>
+      <div><label for="age">Age</label><input id="age" type="number" formControlName="age" min="16" max="100" step="1">
+        @if (invalid('age')) { <small class="error">Enter a whole number from 16 to 100.</small> }</div>
+    </div>
+    <div class="actions"><button type="submit" [disabled]="busy">{{ student ? 'Save changes' : 'Add student' }}</button>
+    @if (student) { <button class="secondary" type="button" (click)="cancelled.emit()" [disabled]="busy">Cancel</button> }</div>
+  </form>
+</section>
