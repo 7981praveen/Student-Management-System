@@ -6,7 +6,11 @@ target/
 .env.*
 !.env.example
 .idea/
-.vscode/
+!.vscode/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
 .settings/
 .classpath
 .project
